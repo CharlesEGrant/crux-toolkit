@@ -516,7 +516,6 @@ else()
     boost_system
     boost_thread
     protobuf
-    protoc
     dl
     m
     ${SSL_SUPPORT}
